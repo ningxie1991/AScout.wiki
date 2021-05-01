@@ -36,7 +36,22 @@ This option would show the user a list of predefined itineraries and he would be
 
 The functional Requirements are summarized below in a business logic flow-diagram:
 
-![business logic flowchart](https://github.com/ningxie1991/AScout/blob/develop/images/Wiki/Bussiness%20Logic%20Flowchart.png)
+<img src="https://github.com/ningxie1991/AScout/blob/develop/images/Wiki/Bussiness%20logic%20Flowchart.png" width="750" height="750">
+
+# Technology Stack and Project Architecture
+
+As a solution we plan to build a web application written in HTML5 and ReactJS. ReactJS is an open-source frontend framework that is based on JavaScript. We chose to use ReactJS because our team has a preference for it, and also because it ensures readability and makes testing easier. The web UI will connect to the application micro-services through REST API using the Spring Web MVC Framework. 
+
+We chose to use Spring boot which is "convention-over-configuration" solution for creating stand-alone, production-grade Spring-based Applications. The main reason we chose to use Spring boot is because it eliminates a lot of the boilerplate configurations and code, and thus it helps us reduce overall development time and increase efficiency. The backend server will make use of our chosen AirBnb data set as well as Google Maps API.
+
+The application will be hosted on AWS as an EC2 instance. (expand later)
+
+We will use Jira for project management and Git for version control. (expand later)
+
+Below is the architecture diagram of the system: 
+
+<img src="https://github.com/ningxie1991/AScout/blob/develop/images/Wiki/AScout%20Architecture.png" width="750" height="750">
+
 
 
 
