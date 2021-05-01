@@ -36,6 +36,8 @@ This option would show the user a list of predefined itineraries and he would be
 
 The functional Requirements are summarized below in a business logic flow-diagram:
 
+![business logic flowchart](https://github.com/ningxie1991/AScout/blob/develop/images/Wiki/Bussiness%20Logic%20Flowchart.png)
+
 
 
 
