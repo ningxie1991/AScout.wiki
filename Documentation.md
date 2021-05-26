@@ -1,0 +1,7 @@
+# Javadoc
+
+Javadoc is generated from the IntelliJ IDE built-in tool.
+
+Browse-Service is the backend service that provide interaction with the MongoDB data storage to retrieve Airbnb listings from the open dataset that is stored in a collection called "airbnb_listings". 
+
+[browse-service Javadoc](https://ningxie1991.github.io/AScout/bs-javadoc/index.html)
