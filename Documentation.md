@@ -10,3 +10,7 @@ Browse-Service is the backend service that provides interaction with the MongoDB
 Calculator-Service is the backend service that provides the algorithm to calculate the best neighborhoods based on a list of attractions queried from the client.
 
 [calculator-service Javadoc](https://ningxie1991.github.io/AScout/cs-javadoc/index.html)
+
+# Backend API Documentation
+
+[browse-service API documentation](https://documenter.getpostman.com/view/15212674/TzXwGKNr)
