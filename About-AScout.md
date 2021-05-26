@@ -24,7 +24,7 @@ When the user enters the AScout web application, they will see a welcome page wi
 
 **Option 1:**
 
-This option would ask the user to enter a list of the major destinations that they would like to visit in their specified city. The user would be able to enter at most 15 (might change) locations in an unordered fashion (we can talk about this). When the user has entered the destinations, he would press a “calculate ideal neighbourhood” button. Then the web application would run the “calculation” algorithm and return the calculated ideal neighbourhood. The user would then be able to start browsing the Airbnb locations in that neighbourhood. (A filtered version of the browsing page)
+This option would ask the user to enter a list of the major destinations that they would like to visit in their specified city. The user would be able to enter the locations in an unordered fashion. When the user has entered the destinations, he would press a “calculate ideal neighbourhood” button. Then the web application would run the “calculation” algorithm and return the calculated ideal neighbourhood. The user would then be able to start browsing the Airbnb locations in that neighbourhood. (A filtered version of the browsing page)
 
 **Option 2:**
 
