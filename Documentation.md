@@ -14,3 +14,5 @@ Calculator-Service is the backend service that provides the algorithm to calcula
 # Backend API Documentation
 
 [browse-service API documentation](https://documenter.getpostman.com/view/15212674/TzXwGKNr)
+
+[calculator-service API documentation](https://documenter.getpostman.com/view/15212674/TzXwGeB7)
