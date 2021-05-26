@@ -1,0 +1,1 @@
+Our project is organized with the scrum board provided in Jira. 
