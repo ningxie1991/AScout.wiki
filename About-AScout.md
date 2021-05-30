@@ -24,13 +24,13 @@ When the user enters the AScout web application, they will see a welcome page wi
 
 **Option 1:**
 
-This option would ask the user to enter a list of the major destinations that they would like to visit in their specified city. The user would be able to enter the locations in an unordered fashion from the Map provided in the UI. When the user has entered the destinations, he would press a “calculate ideal neighbourhood” button. Then the web application would run the “calculation” algorithm and return the calculated ideal neighbourhood. The user would then be able to start browsing the Airbnb locations in that neighbourhood.
+This option would ask the user to enter a list of the major destinations that they would like to visit in their specified city. The user would be able to enter and search the locations in an unordered fashion from the Map provided in the UI. When the user has entered the destinations, he would press a “Find Neighbourhood” button. Then the web application would run the “calculation” algorithm and return the calculated top 3 ideal neighbourhoods. The user would then be able to start browsing the Airbnb locations in a selected neighbourhood from the side panel.
 
 **Option 2:**
 
-This option would show the user a list of predefined itineraries and he would be able to immediately check the ideal neighbourhood listings since the ideal neighbourhoods would be pre-calculated as well.
+This option would show the user a list of predefined itineraries and he would be able to immediately check the ideal neighbourhood listings since the ideal neighbourhoods would be pre-calculated as well. This option is not available yet in version 1.0.0 due to time constraint and will be suitable for future enhancement of the project.
 
-The functional Requirements are summarized below in a business logic flow-diagram:
+The functional requirements are summarized below in a business logic flow-diagram:
 
 <img src="https://github.com/ningxie1991/AScout/blob/develop/images/Wiki/Bussiness%20Logic%20Flowchart%20final.png" width="525" height="732">
 
@@ -38,11 +38,11 @@ The functional Requirements are summarized below in a business logic flow-diagra
 
 As a solution we plan to build a web application written in HTML5 and ReactJS. ReactJS is an open-source frontend framework that is based on JavaScript. We chose to use ReactJS because our team has a preference for it, and also because it ensures readability and makes testing easier. The web UI will connect to the application micro-services through REST API using the Spring Web MVC Framework. 
 
-We chose to use Spring boot which is "convention-over-configuration" solution for creating stand-alone, production-grade Spring-based Applications. The main reason we chose to use Spring boot is because it eliminates a lot of the boilerplate configurations and code, and thus it helps us reduce overall development time and increase efficiency. The backend server will make use of our chosen Airbnb data set as well as Google Maps API.
+We chose to use Spring Boot which is "convention-over-configuration" solution for creating stand-alone, production-grade Spring-based Applications. The main reason we chose to use Spring boot is because it eliminates a lot of the boilerplate configurations and code, and thus it helps us reduce overall development time and increase efficiency. The backend server will make use of our chosen Airbnb data set as well as Google Maps API.
 
-The microservices and the web client will be hosted on Google Cloud Kubernetes as individual pods/containers. 
+The microservices and the web client will be packaged as Docker containers and be hosted on Google Cloud Kubernetes as individual pods and services. 
 
-We will use Jira for project management and Git for version control. (For more details check project organization wiki)
+We will use Jira for project management and Git for version control. (For more details check [project organization wiki](https://github.com/ningxie1991/AScout/wiki/Project-Organization#overview-of-organization))
 
 Below is the architecture diagram of the system: 
 
