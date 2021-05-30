@@ -20,17 +20,13 @@ As this project will be developed in an agile fashion, we have decided to specif
 
 ## Functional Requirements:
 
-When the user enters the AScout web application, they will see a welcome page with the following call to action: “Where would you like to scout?”, and they would be able to enter their destination city. After entering their city, the user will be given 3 options:
+When the user enters the AScout web application, they will see a welcome page with the following call to action: “Where would you like to scout?”, and they would be able to enter their destination city. After entering their city, the user will be given 2 options:
 
 **Option 1:**
 
-This option would ask the user to enter a list of the major destinations that they would like to visit in their specified city. The user would be able to enter the locations in an unordered fashion. When the user has entered the destinations, he would press a “calculate ideal neighbourhood” button. Then the web application would run the “calculation” algorithm and return the calculated ideal neighbourhood. The user would then be able to start browsing the Airbnb locations in that neighbourhood. (A filtered version of the browsing page)
+This option would ask the user to enter a list of the major destinations that they would like to visit in their specified city. The user would be able to enter the locations in an unordered fashion from the Map provided in the UI. When the user has entered the destinations, he would press a “calculate ideal neighbourhood” button. Then the web application would run the “calculation” algorithm and return the calculated ideal neighbourhood. The user would then be able to start browsing the Airbnb locations in that neighbourhood.
 
 **Option 2:**
-
-This option would enable the user to browse all the Airbnb locations in their destination city. The user would also be able to filter the listings according to the dataset columns.
-
-**Option 3: (optional)**
 
 This option would show the user a list of predefined itineraries and he would be able to immediately check the ideal neighbourhood listings since the ideal neighbourhoods would be pre-calculated as well.
 
@@ -46,7 +42,7 @@ We chose to use Spring boot which is "convention-over-configuration" solution fo
 
 The microservices and the web client will be hosted on Google Cloud Kubernetes as individual pods/containers. 
 
-We will use Jira for project management and Git for version control. (expand later)
+We will use Jira for project management and Git for version control. (For more details check project organization wiki)
 
 Below is the architecture diagram of the system: 
 
