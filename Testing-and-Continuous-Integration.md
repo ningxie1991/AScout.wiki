@@ -10,11 +10,11 @@
 # Continuous Integration
 For continuous integration, we make use of GitHub Actions and set up the workflows as below. 
 
-| GitHub Action| Workflow|
-| ------------- | ------------- |
-| Java with Gradle | Build and test with Gradle wrapper |
-| Build and Deploy to GKE | Build a docker container, publish it to Google Container Registry, and deploy to GKE |
-| SonarCloud Plugin| Build and test with gradle and scan with SonarQube  |
+| GitHub Action| Workflow| Example |
+| ------------- | ------------- | ------------- |
+| Java with Gradle | Build and test with Gradle wrapper | [CI for browse-service](https://github.com/ningxie1991/AScout/actions/workflows/CI-browse-service.yml)
+| Build and Deploy to GKE | Build a docker container, publish it to Google Container Registry, and deploy to GKE | [Deploy browse-service](https://github.com/ningxie1991/AScout/actions/workflows/Dev-deploy-browse-service.yml)
+| SonarCloud Plugin| Build and test with gradle and scan with SonarQube  | [SonarCloud for browse-service](https://github.com/ningxie1991/AScout/actions/workflows/CI-SonarCloud-browse-service.yml)
 
 **Java with Gradle** workflow is used to build and test the module using Gradle wrapper and is triggered when commits are pushed to the develop branch for the corresponding subdirectory (i.e. browse-service or calculator-service). This workflow will only build and test each service individually when a change is made to them. 
 
@@ -27,7 +27,7 @@ For continuous integration, we make use of GitHub Actions and set up the workflo
 | Service | JaCoCo Test Report |
 | ------------- | ------------- |
 | browse-service | [coverage](https://ningxie1991.github.io/AScout/bs-jacoco/index.html) |
-| calculator-service |  |
+| calculator-service |  [coverage](https://ningxie1991.github.io/AScout/cs-jacoco/index.html) |
 
 # Quality Check by SonarQube
 
