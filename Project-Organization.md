@@ -43,6 +43,10 @@ Then, Sprint 4 was mainly focused on improving the web application which include
 Sprint 5 also included improvements and minor fixes, but was focused on final testing, and setting up the system to be deployed into production. It also focused on setting up documentation and reports on the project.
 
 ## Jira Reports
+<img src="https://github.com/ningxie1991/AScout/blob/develop/images/Wiki/Release.png" width="800">
+
+
+We have completed 46 issues and released the version 1.0.0. 
 
 A detailed view of each sprint (including stories and subtasks) and project status can be found in our [Jira Dashboard](https://team-1613987352233.atlassian.net/secure/Dashboard.jspa?selectPageId=10001).
 
