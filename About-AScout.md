@@ -32,7 +32,7 @@ This option would show the user a list of predefined itineraries and he would be
 
 The functional Requirements are summarized below in a business logic flow-diagram:
 
-<img src="https://github.com/ningxie1991/AScout/blob/develop/images/Wiki/Bussiness%20logic%20Flowchart.png" width="750" height="750">
+<img src="https://github.com/ningxie1991/AScout/blob/develop/images/Wiki/Bussiness%20Logic%20Flowchart%20final.png" width="750" height="1045">
 
 # Technology Stack and Project Architecture
 
