@@ -12,7 +12,7 @@ In the sections below you will find more details concerning different aspects of
 
 Below is a Gantt chart of our roadmap, which is divided into 4 main Phases, and you can also see the durations of the five sprints.
 
-![Roadmap](https://github.com/ningxie1991/AScout/blob/develop/images/Wiki/ascout_Roadmap_final.png)
+<img src="https://github.com/ningxie1991/AScout/blob/develop/images/Wiki/AScout%20Jira%20Roadmap.png" width="800">
 
 **Phase 1 summary:**
 
