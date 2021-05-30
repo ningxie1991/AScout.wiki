@@ -22,7 +22,7 @@ For Sprint 2 we set out to define an initial UI design prototype, setting up the
 
 **Phase 2 & 3 summary:**
 
-Sprint 3 consisted mainly of software development on the microservices and the front-end. This is where we had to go over multiple iterations until we had a Minimum Viable product. Alongside development testing was also given a priority.
+Sprint 3 consisted mainly of software development on the microservices and the front-end. This is where we had to go over multiple iterations until we had a minimum viable product. Alongside development testing was also given a priority.
 
 Then, Sprint 4 was mainly focused on improving the web application which included removing bugs, adding quality of life improvements, UI improvements. This sprint also included polishing the source coding and removing code smells.
 
