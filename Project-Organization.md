@@ -36,7 +36,7 @@ In order to see the git branching graph please download and open the file: https
 
 # Jira Reports
 
-
+[AScout Project Jira Dashboard](https://team-1613987352233.atlassian.net/secure/Dashboard.jspa?selectPageId=10001)
 
 
 
