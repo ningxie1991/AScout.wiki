@@ -6,7 +6,7 @@ Each team member has a specialized role while working together as a group.
 
 [Ning Xie](https://github.com/ningxie1991) - DevOps Engineer and Project Manager
 
-[Ali Yassine](https://github.com/ayassine96) - Requirements Engineer 
+[Ali Yassine](https://github.com/ayassine96) - Product Owner
 
 [Yuchen Zhang](https://github.com/whostheme) - Java Systems Engineer
 
