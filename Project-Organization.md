@@ -2,7 +2,7 @@
 
 Throughout the project we have followed an adapted Scrum methodology, whereby we tried be as flexible as possible while still maintaining the scrum principles.
 
-We had set an rough overall Roadmap in the beginning stages of the project, where we defined and organized four Epics/Phases (more details in sections below). A weekly meeting was also set where we would begin by everyone presenting their updates and progress, then we would define and assign new tasks as need and setting priorities. After each sprint of the project, the weekly meeting would take the form of a sprint review and the next sprint planning.
+We had set a rough overall roadmap in the beginning stages of the project, where we defined and organized four Epics/Phases (more details in sections below). A weekly meeting was also set where we would begin by everyone presenting their updates and progress, then we would define and assign new tasks as need and setting priorities. After each sprint of the project, the weekly meeting would take the form of a sprint review and the next sprint planning.
 
 To facilitate the scrum process we setup a scrum board in **Jira**. In addition, we used **Zoom** for our weekly meetings, and has setup a **WhatsApp** group to facilitate communication.
 
@@ -30,13 +30,13 @@ Then, Sprint 4 was mainly focused on improving the web application which include
 
 Sprint 5 also included improvements and minor fixes, but was focused on final testing, and setting up the system to be deployed into production. It also focused on setting up documentation and reports on the project.
 
+## Jira Reports
+
+A detailed view of each sprint (including stories and subtasks) and project status can be found in our [Jira Dashboard](https://team-1613987352233.atlassian.net/secure/Dashboard.jspa?selectPageId=10001)
+
+
 # Git Branching Graph & Pull requests:
 
 In order to see the git branching graph please download and open the file: https://github.com/ningxie1991/AScout/blob/develop/images/Wiki/commit-graph.html 
-
-# Jira Reports
-
-[AScout Project Jira Dashboard](https://team-1613987352233.atlassian.net/secure/Dashboard.jspa?selectPageId=10001)
-
 
 
