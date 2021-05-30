@@ -46,4 +46,4 @@ We will use Jira for project management and Git for version control. (For more d
 
 Below is the architecture diagram of the system: 
 
-<img src="https://github.com/ningxie1991/AScout/blob/develop/images/Wiki/AScout%20Architecture%20New.png" width="850" height="700">
+<img src="https://github.com/ningxie1991/AScout/blob/develop/images/Wiki/AScout%20Architecture%20New.png" width="700">
