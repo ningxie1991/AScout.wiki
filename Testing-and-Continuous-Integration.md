@@ -3,6 +3,7 @@
 | Type | Tool |
 | ------------- | ------------- |
 | Functional  | JUnit5 |
+| Functional  | Mockito |
 | Coverage| JaCoCo|
 | Structural| SonarQube  |
 
