@@ -32,7 +32,7 @@ Sprint 5 also included improvements and minor fixes, but was focused on final te
 
 ## Jira Reports
 
-A detailed view of each sprint (including stories and subtasks) and project status can be found in our [Jira Dashboard](https://team-1613987352233.atlassian.net/secure/Dashboard.jspa?selectPageId=10001)
+A detailed view of each sprint (including stories and subtasks) and project status can be found in our [Jira Dashboard](https://team-1613987352233.atlassian.net/secure/Dashboard.jspa?selectPageId=10001) (Jira account login required)
 
 
 # Git Branching Graph & Pull requests:
