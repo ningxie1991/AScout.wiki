@@ -39,4 +39,8 @@ A detailed view of each sprint (including stories and subtasks) and project stat
 
 In order to see the git branching graph please download and open the file: https://github.com/ningxie1991/AScout/blob/develop/images/Wiki/commit-graph.html 
 
+For the branch naming convention, the main branch was used for the production environment, while the develop branch was used for the development environment. In addition, the other branches follow the Jira Story ID's.
+
+You can find how pull requests were handled here: [Pull Requests](https://github.com/ningxie1991/AScout/pulls)
+
 
