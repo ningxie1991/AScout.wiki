@@ -1,3 +1,15 @@
+# Overview of Development Team
+
+Each team member has a specialized role while working together as a group. 
+
+[Yasara Peiris](https://github.com/YasaraPeiris) - Web UI Design and Development
+
+[Ning Xie](https://github.com/ningxie1991) - DevOps Engineer and Project Manager
+
+[Ali Yassine](https://github.com/ayassine96) - Requirements Engineer 
+
+[Yuchen Zhang](https://github.com/whostheme) - Java Systems Engineer
+
 # Overview of Organization
 
 Throughout the project we have followed an adapted Scrum methodology, whereby we tried be as flexible as possible while still maintaining the scrum principles.
@@ -34,12 +46,14 @@ Sprint 5 also included improvements and minor fixes, but was focused on final te
 
 A detailed view of each sprint (including stories and subtasks) and project status can be found in our [Jira Dashboard](https://team-1613987352233.atlassian.net/secure/Dashboard.jspa?selectPageId=10001).
 
+# Project Repository
+For storing the source code, we chose to follow a [Monorepo](https://en.wikipedia.org/wiki/Monorepo) structure as our project is quite small and only has two micro services. We are keeping all the modules, including the client and back-end microservices within one repository. The **GitHub Actions** CI/CD pipeline allows the workflows to be triggered on individual subdirectories, therefore we are able to build, test and deploy each micro service and client module separately while keeping them in the same repository. 
 
 # Git Branching Graph & Pull requests:
 
 In order to see the git branching graph please download and open the file: https://github.com/ningxie1991/AScout/blob/develop/images/Wiki/commit-graph.html 
 
-For the branch naming convention, the main branch was used for the production environment, while the develop branch was used for the development environment. In addition, the other branches follow the Jira Story ID's.
+For versioning control, we reserve the main branch for release activities, and the develop branch is used for development. In order to connect the development activities with the Jira stories, the naming convention for each feature branch is prefixed with the corresponding Jira story ID. The CI pipeline is used on the develop branch and the CD pipeline is used for both develop and main branches. Because we are keeping a Monorepo structure as mentioned above, the **SonarCloud Plugin** workflow has some limitations since it can only scan and generate report for one module at a time. In order to scan and generate SonarCloud reports for the two microservices separately, we created two branches specifically for Sonar scanning. The two branches are scan-browse-service and scan-calculator-service.
 
 You can find how pull requests were handled here: [Pull Requests](https://github.com/ningxie1991/AScout/pulls)
 
